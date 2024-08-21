@@ -1,0 +1,1 @@
+欢迎来到Photo Organizer的Wiki！
